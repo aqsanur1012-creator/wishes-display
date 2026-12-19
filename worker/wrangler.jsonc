@@ -1,0 +1,16 @@
+{
+    "$schema": "node_modules/wrangler/config-schema.json",
+    "name": "wishes-display-api",
+    "main": "src/index.js",
+    "compatibility_date": "2026-12-16",
+    "observability": {
+        "enabled": true
+    },
+    "d1_databases": [
+        {
+            "binding": "DB",
+            "database_name": "wishes-db",
+            "database_id": "086de74b-5d24-412b-a03f-eee85da4c0e5"
+        }
+    ]
+}
