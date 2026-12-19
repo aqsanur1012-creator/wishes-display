@@ -1,0 +1,10 @@
+.wrangler/
+**/.wrangler/
+worker/
+.git/
+.freebuff/
+README.md
+SITE-THEME.md
+wrangler.jsonc
+.assetsignore
+.gitignore
